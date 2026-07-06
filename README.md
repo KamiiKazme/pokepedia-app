@@ -1,16 +1,99 @@
-# pokepedia
+# 📖 Pokepedia
 
-A new Flutter project.
+A Flutter application that lets users explore Pokémon information through a clean, responsive, and interactive interface. The app integrates Firebase for authentication and data management, providing a smooth and engaging Pokédex experience.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+* 🔐 User authentication with Firebase Authentication
+* 📱 Clean and responsive Material Design UI
+* 🔍 Browse and explore Pokémon information
+* ⚡ Fast and intuitive user experience
+* ☁️ Firebase integration for backend services
+* 🎯 Cross-platform support (Android, iOS, Windows, Linux, macOS)
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* **Flutter**
+* **Dart**
+* **Firebase Authentication**
+* **Cloud Firestore**
+* **Material Design**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
+```text
+lib/
+├── screens/
+├── widgets/
+├── models/
+├── services/
+├── utils/
+└── main.dart
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+* Flutter SDK
+* Dart SDK
+* Android Studio or VS Code
+* Firebase Project
+
+### Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/KamiiKazme/flutter-pokepedia.git
+```
+
+2. Navigate to the project folder
+
+```bash
+cd flutter-pokepedia
+```
+
+3. Install dependencies
+
+```bash
+flutter pub get
+```
+
+4. Run the application
+
+```bash
+flutter run
+```
+
+## 📸 Screenshots
+
+Add screenshots of the application here.
+
+Example:
+
+```
+screenshots/
+├── home.png
+├── login.png
+├── pokemon_details.png
+└── profile.png
+```
+
+## 📌 Future Improvements
+
+* Pokémon search functionality
+* Favorites system
+* Dark mode
+* Advanced filtering and sorting
+* Offline data caching
+
+## 👨‍💻 Author
+
+**Himanshu Singh**
+
+GitHub: https://github.com/KamiiKazme
+
+---
+
+If you found this project helpful, consider giving it a ⭐ on GitHub!

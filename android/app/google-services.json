@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "564260646197",
+    "project_id": "pokepedia-3d468",
+    "storage_bucket": "pokepedia-3d468.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564260646197:android:cedf92abbdc611d6abb07c",
+        "android_client_info": {
+          "package_name": "com.example.pokepedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDktKxU4Psq6iMBo-7zJKV8bCeapBcCDxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
